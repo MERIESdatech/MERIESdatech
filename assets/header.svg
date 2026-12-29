@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="Hamza Hakkache, Full-Stack Developer">
+<style>
+text{font-family:Segoe UI,Helvetica,Arial,sans-serif}
+.m{font-family:Consolas,Menlo,monospace;font-size:15px;fill:#7ee787}
+.in{opacity:0;animation:in .8s ease forwards}
+.d1{animation-delay:.3s}.d2{animation-delay:.9s}.d3{animation-delay:1.5s}
+.orb{animation:float 7s ease-in-out infinite alternate}
+.o2{animation-delay:-3s}
+.line{stroke-dasharray:420;stroke-dashoffset:420;animation:draw 1.6s ease .9s forwards}
+.cur{animation:blink 1s steps(1) infinite}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes float{to{transform:translate(60px,30px)}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes blink{50%{opacity:0}}
+</style>
+<defs>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#58a6ff"/><stop offset="1" stop-color="#bc8cff"/></linearGradient>
+<radialGradient id="r"><stop offset="0" stop-color="#58a6ff" stop-opacity=".35"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="p"><stop offset="0" stop-color="#bc8cff" stop-opacity=".35"/><stop offset="1" stop-color="#bc8cff" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect width="900" height="260" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect width="900" height="260" fill="#0d1117"/>
+<circle class="orb" cx="120" cy="40" r="180" fill="url(#r)"/>
+<circle class="orb o2" cx="720" cy="200" r="200" fill="url(#p)"/>
+<text class="m in" x="60" y="62">$ whoami<tspan class="cur"> ▋</tspan></text>
+<text class="in d1" x="58" y="128" font-size="56" font-weight="700" fill="#f0f6fc">Hamza Hakkache</text>
+<text class="in d2" x="60" y="172" font-size="26" fill="url(#g)">Full-Stack Developer · Application Security</text>
+<path class="line" d="M60 192H480" stroke="#58a6ff" stroke-width="3" fill="none"/>
+<text class="m in d3" x="60" y="228">Build it. Secure it. Ship it. — Morocco</text>
+</g>
+</svg>
